@@ -1,13 +1,13 @@
 # 📦 Modelo de Segmentación ABC-XYZ y Política de Abastecimiento (DistriAndes)
 
-![Dashboard Control de Inventarios Power BI](https://githubusercontent.com)
+![Dashboard Control de Inventarios Power BI](dashboard_distriandes.png)
 
 ## 🎯 Objetivo del Proyecto
 Optimizar la gestión de inventarios y el capital de trabajo de un catálogo de **25 SKUs** mediante la clasificación combinada **Pareto (ABC)** y **variabilidad de demanda (XYZ)**, estableciendo niveles dinámicos de Stock de Seguridad, Punto de Reorden (ROP) y alertas de sobrestock para la toma de decisiones gerenciales.
 
-## ⬇️ Descarga Directa de Entregables
-* 📊 **[Descargar Modelo Excel ABC-XYZ (.xlsx)](https://githubusercontent.com)** — Base de datos con fórmulas dinámicas, cálculo de SS, ROP y semáforo operativo.
-* 📈 **[Descargar Dashboard Power BI (.pbix)](https://githubusercontent.com)** — Proceso ETL en Power Query, tabla de medidas DAX y visualización interactiva.
+## ⬇️ Entregables del Proyecto
+* 📊 **[Abrir / Descargar Modelo Excel ABC-XYZ (.xlsx)](Modelo_ABC_XYZ_Valentina.xlsx)** — Base de datos con fórmulas dinámicas, cálculo de SS, ROP y semáforo operativo.
+* 📈 **[Abrir / Descargar Dashboard Power BI (.pbix)](Dashboard_ABC_XYZ_DistriAndes.pbix)** — Proceso ETL en Power Query, tabla de medidas DAX y visualización interactiva.
 
 ## 📊 Hallazgos Principales y Diagnóstico de Negocio
 * **Valor Total del Inventario Actual:** `$1.096.381.100 COP`.
