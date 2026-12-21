@@ -24,4 +24,3 @@ Optimizar la gestión de inventarios y el capital de trabajo de un catálogo de 
   * **Stock de Seguridad (SS):** $SS = Z \times \sigma_{\text{diaria}} \times \sqrt{\text{Lead Time}}$ con factores de servicio diferenciados ($Z_A = 1.65$, $Z_B = 1.28$, $Z_C = 0.84$).
   * **Punto de Reorden (ROP):** $ROP = (\text{Consumo Diario} \times \text{Lead Time}) + SS$.
 * **Power BI & DAX:** Limpieza de datos en Power Query, creación de tabla dedicada `_Medidas` y uso de funciones iteradoras y de contexto (`SUM`, `AVERAGE`, `SUMX`, `CALCULATE`, `COUNTROWS`).
-
