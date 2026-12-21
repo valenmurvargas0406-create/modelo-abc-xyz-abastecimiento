@@ -1,6 +1,6 @@
 # 📦 Modelo de Segmentación ABC-XYZ y Política de Abastecimiento (DistriAndes)
 
-![Dashboard Control de Inventarios Power BI](dashboard_distriandes.png)
+<img width="964" height="542" alt="Captura de pantalla 2026-12-21 070048" src="https://github.com/user-attachments/assets/a2aece45-5a7d-4ce2-9e7e-6e4d5e11cb18" />
 
 ## 🎯 Objetivo del Proyecto
 Optimizar la gestión de inventarios y el capital de trabajo de un catálogo de **25 SKUs** mediante la clasificación combinada **Pareto (ABC)** y **variabilidad de demanda (XYZ)**, estableciendo niveles dinámicos de Stock de Seguridad, Punto de Reorden (ROP) y alertas de sobrestock para la toma de decisiones gerenciales.
